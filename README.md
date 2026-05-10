@@ -2,7 +2,7 @@
 
 > Full-stack cosmetics store with a luxury rose-gold aesthetic, JWT auth, cart, and admin dashboard.
 
-**[Live demo →](#)**
+**[Live demo →](https://lumiere-k27c.onrender.com/)**
 
 ![preview](client/docs/preview.png)
 
